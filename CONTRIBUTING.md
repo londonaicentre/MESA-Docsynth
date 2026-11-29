@@ -5,7 +5,7 @@ Everyone is welcome to contribute suggestions to MESA-Docsynth (bug reports, fea
 ## Ways to contribute
 
 Open an issue on [londonaicentre/MESA-Docsynth](https://github.com/londonaicentre/MESA-Docsynth/issues) to report a bug, suggest a feature or point out a documentation problem.
-A suggestion describes the change in words or pseudocode, as the licence grants no right to modify the code.
+A suggestion describes the change in words or pseudocode, as the licence grants no right to modify the software.
 
 ## What happens to code you share
 
