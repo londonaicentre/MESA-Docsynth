@@ -1,6 +1,6 @@
 # Contributing to MESA-Docsynth
 
-Maintainers contribute to MESA-Docsynth through the workflow under [Development](#development), and anyone else is welcome to contribute suggestions: bug reports, feature ideas and documentation fixes.
+Everyone is welcome to contribute suggestions to MESA-Docsynth (bug reports, feature ideas and documentation fixes), and maintainers also contribute code through the workflow under [Development](#development).
 
 ## Ways to contribute
 
