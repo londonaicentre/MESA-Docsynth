@@ -5,12 +5,12 @@ Everyone is welcome to contribute suggestions to MESA-Docsynth (bug reports, fea
 ## Ways to contribute
 
 Open an issue on [londonaicentre/MESA-Docsynth](https://github.com/londonaicentre/MESA-Docsynth/issues) to report a bug, suggest a feature or point out a documentation problem.
-A draft pull request or code snippet is welcome to illustrate a suggestion.
+A suggestion describes the change in words or pseudocode, as the licence grants no right to modify the code.
 
 ## What happens to code you share
 
 Code shared in an issue or pull request is never merged or copied, due to licensing restrictions.
-A maintainer writes any change independently, then closes the draft pull request, crediting it.
+A maintainer writes any change independently, crediting the suggestion.
 An NHS organisation that wants to contribute code directly can agree terms for it by emailing <gstt.ai-centre@nhs.net>.
 
 ## Ideas are given freely
